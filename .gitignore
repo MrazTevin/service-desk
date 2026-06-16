@@ -39,3 +39,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+
+# build_tools
+.kiro
+CLAUDE.md
+AGENTS.md
+SPEC.md
+DOCS.md
+GIT_HISTORY.md
